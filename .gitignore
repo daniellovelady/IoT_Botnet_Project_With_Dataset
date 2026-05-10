@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary output
+*.log
+*.tmp
+
+# Optional: uncomment this if the dataset is too large for GitHub
+# data/
+
+# Optional: model/output artifacts
+*.pt
+*.pth
+*.pkl
+*.joblib
+results.csv
+
+*.rar
