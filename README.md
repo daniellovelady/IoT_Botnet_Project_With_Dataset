@@ -145,8 +145,8 @@ Python 3.9 or newer is recommended.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git
-cd YOUR-REPOSITORY-NAME
+git clone https://github.com/daniellovelady/IoT_Botnet_Project_With_Dataset.git
+cd IoT_Botnet_Project_With_Dataset
 ```
 
 Create and activate a virtual environment:
